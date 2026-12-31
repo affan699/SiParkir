@@ -1,0 +1,23 @@
+# Kredensial dan konfigurasi sensitif
+.env
+.env.*
+!.env.example
+seed.php
+
+# Dependencies
+node_modules/
+vendor/
+
+# Backup database
+backup/
+dump/
+*.bson
+*.zip
+*.bak
+
+# Log
+*.log
+
+# Editor
+.vscode/
+.idea/

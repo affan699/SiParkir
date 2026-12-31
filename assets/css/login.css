@@ -1,0 +1,241 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FBF9F6;
+    color: #331200;
+    padding: 24px;
+    position: relative;
+}
+
+/* Background blur */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(
+            circle at 10% 15%,
+            #c68b5c 0%,
+            transparent 40%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            #76b5a9 0%,
+            transparent 40%
+        ),
+        linear-gradient(
+            135deg,
+            #ead6be,
+            #fbf9f6,
+            #cde3dd
+        );
+    filter: blur(35px);
+    z-index: -1;
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 460px;
+}
+
+.brand {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.brand-icon {
+    width: 64px;
+    height: 64px;
+    background: #903F00;
+    color: white;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px;
+    box-shadow: 0 8px 25px #903f0030;
+}
+
+.brand-icon span {
+    font-size: 36px;
+}
+
+.brand h1 {
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.brand p {
+    font-size: 13px;
+    color: #564338;
+}
+
+/* Glassmorphism */
+
+.login-card {
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255, 255, 255, 0.85);
+    border-radius: 24px;
+    padding: 32px;
+    box-shadow: 0 20px 60px rgba(51, 18, 0, 0.10);
+}
+
+.login-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 20px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #ddc1b3;
+}
+
+.login-header h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.login-header p {
+    font-size: 13px;
+    color: #564338;
+    line-height: 1.6;
+}
+
+.badge-pos {
+    background: #99EFE5;
+    color: #00201D;
+    font-size: 11px;
+    font-weight: 600;
+    border-radius: 50px;
+    padding: 7px 12px;
+    white-space: nowrap;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.input-wrapper {
+    position: relative;
+}
+
+.input-wrapper > .material-symbols-outlined {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #897267;
+    font-size: 21px;
+}
+
+.input-wrapper input {
+    width: 100%;
+    height: 48px;
+    padding: 12px 45px;
+    border: 1px solid #DDC1B3;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.65);
+    font: inherit;
+    font-size: 14px;
+    color: #331200;
+    outline: none;
+    transition: 0.2s;
+}
+
+.input-wrapper input:focus {
+    border-color: #903F00;
+    box-shadow: 0 0 0 3px rgba(144, 63, 0, 0.12);
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    color: #897267;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.btn-login {
+    width: 100%;
+    min-height: 48px;
+    background: #903F00;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.2s;
+}
+
+.btn-login:hover {
+    background: #703100;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px #903f0030;
+}
+
+.alert-error {
+    background: #FFDAD6;
+    color: #BA1A1A;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-size: 13px;
+}
+
+.login-footer {
+    text-align: center;
+    color: #564338;
+    font-size: 12px;
+    margin-top: 22px;
+}
+
+.tarif-footer {
+    text-align: center;
+    color: #564338;
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 24px;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 22px;
+    }
+
+    .brand h1 {
+        font-size: 23px;
+    }
+}
